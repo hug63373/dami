@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff4cf">
+<title>米奇 · 三年级二班</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#2f3552;--muted:#666d8a;--card:#fff;--radius:22px}
+body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;color:var(--ink);
+background:linear-gradient(160deg,#fff6d8,#e7f7ff 55%,#ffeef6);min-height:100svh}
+.wrap{width:min(1040px,100% - 32px);margin-inline:auto;padding:clamp(28px,6vw,64px) 0 36px}
+header{text-align:center;margin-bottom:clamp(24px,5vw,42px)}
+.badge{display:inline-block;background:#ff6b9d;color:#fff;font-weight:700;letter-spacing:.18em;
+padding:7px 18px;border-radius:999px;box-shadow:0 5px 0 #df4f82;transform:rotate(-2deg);font-size:14px}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.12;margin:22px 0 12px}
+h1 span{background:linear-gradient(90deg,#ff5964,#ff9f1c,#2ec4b6,#4361ee,#9b5de5);
+-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(16px,2.6vw,20px);line-height:1.7}
+.school{display:inline-block;margin-top:18px;background:#fff;border:3px dashed #ffb703;border-radius:16px;
+padding:10px 22px;font-weight:700;color:#8a5a00}
+h2{font-size:clamp(23px,4vw,30px);text-align:center;margin:clamp(30px,6vw,46px) 0 18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border-radius:var(--radius);padding:24px 20px;text-align:center;
+box-shadow:0 8px 22px rgba(60,60,120,.10);border-top:8px solid var(--c,#ccc)}
+.card .icon{font-size:44px;line-height:1}
+.card h3{font-size:21px;margin:12px 0 8px;color:var(--c)}
+.card p{color:var(--muted);line-height:1.65;font-size:15px}
+.wide{grid-column:span 3;text-align:left;display:flex;gap:18px;align-items:center}
+.wide .icon{flex:none}.wide h3{margin-top:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags li{list-style:none;background:#f1f5f9;border-radius:999px;padding:5px 12px;font-size:14px}
+.puzzles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;align-items:start}
+.puzzle{background:#fff;border-radius:var(--radius);
+padding:22px;box-shadow:0 8px 22px rgba(60,60,120,.10);text-align:center}
+.puzzle h3{color:#7b2cbf;font-size:21px;margin-bottom:10px}
+.puzzle p{color:var(--muted);line-height:1.7;margin-bottom:16px}
+.board{display:grid;grid-template-columns:repeat(8,1fr);border:6px solid #8a5a2b;border-radius:8px;overflow:hidden}
+.sq{aspect-ratio:1;display:grid;place-items:center;font-size:clamp(24px,7vw,38px);line-height:1}
+.light{background:#f0d9b5}.dark{background:#b58863}
+.w{color:#fff;text-shadow:0 0 3px #000,0 2px 2px rgba(0,0,0,.6)}
+.b{color:#222}
+details{margin-top:16px;color:var(--muted);line-height:1.7}
+summary{cursor:pointer;font-weight:700;color:#7b2cbf}
+.motto{margin-top:clamp(30px,6vw,46px);background:#4361ee;color:#fff;text-align:center;
+border-radius:var(--radius);padding:28px 22px;box-shadow:0 10px 0 #2b3a9e;
+font-size:clamp(21px,4vw,30px);font-weight:800;line-height:1.55}
+footer{text-align:center;color:#7a7a99;line-height:1.8;padding-top:30px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.wide{grid-column:span 2}
+.puzzles{grid-template-columns:1fr}.puzzle{width:min(460px,100%);margin-inline:auto}}
+@media(max-width:430px){.grid{gap:12px}.card{padding:20px 14px}.card .icon{font-size:36px}
+.card h3{font-size:19px}.wide{flex-direction:column;text-align:center}.tags{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge">我的个人主页</span>
+  <h1>你好，我是<span>米奇！</span></h1>
+  <p class="lead">爱运动、爱动脑、爱音乐，也爱读书。</p>
+  <div class="school">🏫 南师大小学 · <span class="gradeText">三年级二班</span></div>
+</header>
+
+<main>
+  <h2>🌈 我的爱好</h2>
+  <div class="grid">
+    <section class="card" style="--c:#0077b6"><div class="icon">🏊</div><h3>游泳</h3><p>像小鱼一样自由自在，越游越有劲。</p></section>
+    <section class="card" style="--c:#e07b00"><div class="icon">🏃</div><h3>跑步</h3><p>风从耳边吹过，坚持到底不放弃。</p></section>
+    <section class="card" style="--c:#7b2cbf"><div class="icon">♟️</div><h3>国际象棋</h3><p>小小棋盘，大大智慧，每一步都认真想。</p></section>
+    <section class="card" style="--c:#d90429"><div class="icon">🎻</div><h3>小提琴</h3><p>四根弦，拉出高高低低的歌。</p></section>
+    <section class="card" style="--c:#0a9396"><div class="icon">📚</div><h3>读书</h3><p>每本书里，都有一个新世界。</p></section>
+    <section class="card" style="--c:#386641"><div class="icon">🦖</div><h3>恐龙</h3><p>认识远古的大家伙，越看越好奇。</p></section>
+
+    <section class="card wide" style="--c:#386641">
+      <div class="icon">🦕</div>
+      <div><h3>我的恐龙朋友</h3>
+      <ul class="tags"><li>霸王龙</li><li>腕龙</li><li>三角龙</li><li>剑龙</li><li>棘龙</li><li>迅猛龙</li><li>甲龙</li><li>梁龙</li></ul>
+      <p style="margin-top:10px">小知识：今天的小鸟，是恐龙的后代哦！</p></div>
+    </section>
+
+    <section class="card wide" style="--c:#d90429">
+      <div class="icon">🎵</div>
+      <div><h3>我的音乐世界</h3>
+      <ul class="tags"><li>🎻 小提琴</li><li>🪈 长笛</li><li>🎺 小号</li><li>🥁 鼓</li><li>🎸 吉他</li><li>🎷 萨克斯</li></ul>
+      <p style="margin-top:10px">每种乐器，都有自己特别的声音。（没有钢琴！）</p></div>
+    </section>
+  </div>
+
+  <h2>♟️ 象棋小谜题</h2>
+  <div class="puzzles">
+    <div class="puzzle">
+      <h3>谜题一 · 升变将杀</h3>
+      <p>轮到白棋走：一步将杀黑王，你能找到吗？</p>
+      <div class="board" data-board="0" aria-label="国际象棋谜题一棋盘"></div>
+      <details><summary>想好了吗？点这里看答案</summary>
+        <p><b>f8 升变成皇后，将杀！</b><br>新皇后守住 g8，白王守住 h7，黑王无处可逃。</p>
+      </details>
+    </div>
+    <div class="puzzle">
+      <h3>谜题二 · 后排将杀</h3>
+      <p>黑王躲在自己的小兵后面，看起来很安全。白棋一步将杀！</p>
+      <div class="board" data-board="1" aria-label="国际象棋谜题二棋盘"></div>
+      <details><summary>想好了吗？点这里看答案</summary>
+        <p><b>Re8，将杀！</b><br>车冲到最后一排将军，黑王被自己的三个小兵挡住，往下跑不了，左右也被车守住啦。</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="motto">强健的身体 + 聪明的大脑<br>+ 美妙的音乐 = 快乐的我！</div>
+</main>
+
+<footer>
+  <p>⭐ ⭐ ⭐</p>
+  <p>南师大小学<span class="gradeText">三年级二班</span> · 快乐成长中</p>
+</footer>
+</div>
+
+<script>
+// 谜题一：黑王 h8，白兵 f7，白王 g6；谜题二：黑王 g8，黑兵 f7/g7/h7，白车 e1，白王 g1
+const puzzles=[
+  {7:["♚","b"],13:["♙","w"],22:["♔","w"]},
+  {6:["♚","b"],13:["♟","b"],14:["♟","b"],15:["♟","b"],60:["♖","w"],62:["♔","w"]}
+];
+document.querySelectorAll(".board").forEach(board=>{
+  const pieces=puzzles[+board.dataset.board];
+  for(let i=0;i<64;i++){
+    const d=document.createElement("div");
+    d.className="sq "+(((i>>3)+i)%2?"dark":"light")+(pieces[i]?" "+pieces[i][1]:"");
+    d.textContent=pieces[i]?pieces[i][0]:"";
+    board.appendChild(d);
+  }
+});
+</script>
+</body>
+</html>
